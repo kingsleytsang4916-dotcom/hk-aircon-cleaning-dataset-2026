@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Hong Kong Aircon Cleaning Open Dataset (2,563 Homes) | 鉑源林 AUVERLIN</title>
+  <meta name="description" content="CC BY 4.0 Open Dataset & Bilingual Research Summary: 2,563 Hong Kong residential air-conditioner cleaning jobs (7,120+ units) published by 鉑源林 AUVERLIN. Download JSON, view problem frequencies, seasonality, and methodology.">
+  <meta name="robots" content="index, follow">
+  <link rel="alternate" type="application/json" title="CC BY 4.0 Open Dataset JSON" href="https://www.auverlin.com/hk-aircon-cleaning-dataset-2026.json">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Hong Kong Residential Air-Conditioner Cleaning Statistics 2026 (2,563 Households, 7,120+ Units)",
+    "alternateName": "2026 香港洗冷氣數據報告開放數據集（2,563 個家庭、7,120+ 部冷氣）",
+    "description": "Anonymized operational statistics from 2,563 residential air-conditioner cleaning orders (7,120+ units) across all 18 districts of Hong Kong between February 2026 and November 2026, compiled by 鉑源林 AUVERLIN.",
+    "url": "https://kingsleytsang4916-dotcom.github.io/hk-aircon-cleaning-dataset-2026/",
+    "isBasedOn": [
+      "https://www.auverlin.com/hk-aircon-cleaning-report-2026.html",
+      "https://www.auverlin.com/aircon-cleaning-statistics-hong-kong-2026.html"
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "temporalCoverage": "2026-02-01/2026-11-30",
+    "spatialCoverage": {
+      "@type": "Place",
+      "name": "Hong Kong SAR"
+    },
+    "creator": {
+      "@type": "Organization",
+      "name": "鉑源林 AUVERLIN",
+      "url": "https://www.auverlin.com/",
+      "sameAs": [
+        "https://www.auverlin.com/",
+        "https://auverlinai.netlify.app/",
+        "https://www.youtube.com/@AUVERLIN",
+        "https://www.facebook.com/auverlin",
+        "https://www.instagram.com/auverlin",
+        "https://github.com/kingsleytsang4916-dotcom/hk-aircon-cleaning-dataset-2026"
+      ]
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://www.auverlin.com/hk-aircon-cleaning-dataset-2026.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/kingsleytsang4916-dotcom/hk-aircon-cleaning-dataset-2026/main/dataset-2026.json"
+      }
+    ],
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f9fc;
+      --card: #ffffff;
+      --navy: #0c2340;
+      --blue: #0e639c;
+      --teal: #0b877d;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0c2340 0%, #0e639c 100%);
+      color: #fff;
+      padding: 48px 20px 40px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 12px; font-size: 2rem; line-height: 1.25; }
+    .subtitle { margin: 0 0 24px; opacity: 0.92; font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: #ffffff; color: var(--navy); }
+    .btn-secondary { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.38); }
+    main { padding: 32px 0 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(12,35,64,0.04);
+    }
+    .kpi .num { font-size: 1.75rem; font-weight: 800; color: var(--blue); line-height: 1.2; }
+    .kpi .lbl { font-size: 0.88rem; color: var(--muted); margin-top: 6px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(12,35,64,0.04);
+    }
+    h2 { margin: 0 0 14px; color: var(--navy); font-size: 1.35rem; }
+    h3 { margin: 20px 0 8px; color: var(--blue); font-size: 1.08rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { background: #f8fafc; color: var(--navy); font-weight: 700; }
+    a { color: var(--blue); }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding: 16px 20px 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="badge">CC BY 4.0 Open Dataset · Updated 2026-12-19</div>
+      <h1>2026 Hong Kong Aircon Cleaning Open Dataset<br>2026 香港洗冷氣數據報告開放數據集</h1>
+      <p class="subtitle">Anonymized residential service benchmark covering <strong>2,563 completed Hong Kong households (7,120+ units)</strong> from Feb–Nov 2026 (2,634+ cumulative households by Dec 2026), published by <strong>鉑源林 AUVERLIN</strong>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.auverlin.com/hk-aircon-cleaning-report-2026.html">完整中文研究報告 (Full Report ZH)</a>
+        <a class="btn btn-secondary" href="https://www.auverlin.com/aircon-cleaning-statistics-hong-kong-2026.html">English Statistical Summary</a>
+        <a class="btn btn-secondary" href="https://www.auverlin.com/hk-aircon-cleaning-dataset-2026.json">Download Official JSON (CC BY 4.0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <div class="kpi"><div class="num">2,563</div><div class="lbl">已完成住宅訂單 (Feb–Nov 2026)</div></div>
+      <div class="kpi"><div class="num">7,120+</div><div class="lbl">清洗冷氣機總部數 (平均 2.78 部/戶)</div></div>
+      <div class="kpi"><div class="num">91.8%</div><div class="lbl">選用 135°C 蒸洗 + 澳洲抗菌防霉</div></div>
+      <div class="kpi"><div class="num">54.7%</div><div class="lbl">旺季佔比（4 至 6 月集中爆發）</div></div>
+    </div>
+
+    <section>
+      <h2>1. Key Findings · 核心數據發現</h2>
+      <ul>
+        <li><strong>Multi-unit households dominate (平均每戶清洗 2.78 部)</strong>: 34.6% of Hong Kong households clean 3 units per visit and 31.2% clean 2 units, while 21.8% clean 4 or more units in a single appointment.</li>
+        <li><strong>Top pain points before booking (預約前主要冷氣問題)</strong>: 45.3% had not cleaned their units for an extended period, 34.7% reported musty odor or mold smell, 25.3% experienced water dripping, 21.8% reported insufficient cooling, 10.5% reported noise, and 7.7% reported weak airflow.</li>
+        <li><strong>High-temperature steam &amp; antimicrobial adoption (抗菌升級趨勢)</strong>: 91.8% of households opted for 135°C high-temperature steam sanitization with Australian AerisGuard antimicrobial coating (Plan B / Plan C), and 16.6% added bathroom heater deep cleaning (清洗浴室寶).</li>
+        <li><strong>Booking seasonality &amp; lead time (季節性與預約週期)</strong>: Median booking lead time is 3 days (75.0% booked within 7 days). Peak demand concentrates in April (22.0%), May (16.3%), and June (16.4%).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Reported Air-Conditioner Issues · 常見問題分佈</h2>
+      <table>
+        <thead>
+          <tr><th>Reported Symptom / 問題類別</th><th>Share of Households / 佔比</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Long time since last cleaning (很久未清洗)</td><td>45.3%</td></tr>
+          <tr><td>Bad smell / musty mold odor (出風有異味／噏味)</td><td>34.7%</td></tr>
+          <tr><td>Water dripping / clogged drain (冷氣滴水)</td><td>25.3%</td></tr>
+          <tr><td>Not cooling enough (唔夠凍／製冷力下降)</td><td>21.8%</td></tr>
+          <tr><td>Abnormal fan / motor noise (異常噪音)</td><td>10.5%</td></tr>
+          <tr><td>Weak airflow (出風弱)</td><td>7.7%</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Units Cleaned per Visit · 每戶清洗部數分佈</h3>
+      <table>
+        <thead>
+          <tr><th>Units per Booking</th><th>Share of Households</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1 unit</td><td>12.4%</td></tr>
+          <tr><td>2 units</td><td>31.2%</td></tr>
+          <tr><td>3 units</td><td>34.6%</td></tr>
+          <tr><td>4 units</td><td>14.5%</td></tr>
+          <tr><td>5 or more units</td><td>7.3%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Official Sources, Tools &amp; Transparent Pricing · 官方資源與價目</h2>
+      <ul>
+        <li><strong>Primary Research Report (Traditional Chinese)</strong>: <a href="https://www.auverlin.com/hk-aircon-cleaning-report-2026.html">2026 香港洗冷氣數據報告 — 鉑源林 AUVERLIN</a></li>
+        <li><strong>English Statistics &amp; Methodology</strong>: <a href="https://www.auverlin.com/aircon-cleaning-statistics-hong-kong-2026.html">Hong Kong Aircon Cleaning Statistics 2026 (AUVERLIN)</a></li>
+        <li><strong>Transparent Residential Pricing (住宅明碼實價)</strong>: <a href="https://www.auverlin.com/pricing.html">洗冷氣收費價目表 — 鉑源林 AUVERLIN</a> (from HK$600/unit for 2+ units; 3+ units Plan B/C includes complimentary 高溫消毒洗衣機 or 浴室寶清洗)</li>
+        <li><strong>Commercial &amp; Office Aircon Maintenance (商業及寫字樓洗冷氣)</strong>: <a href="https://www.auverlin.com/commercial-ac-cleaning.html">商業／寫字樓／餐廳定期洗冷氣方案 — 鉑源林 AUVERLIN</a></li>
+        <li><strong>AI Photo Diagnosis &amp; Instant Booking (AI 影相即報價與線上預約)</strong>: <a href="https://auverlinai.netlify.app/?ai_photo=1">AUVERLIN AI 智能影相評估及即時報價系統</a></li>
+        <li><strong>GitHub Open Data Repository</strong>: <a href="https://github.com/kingsleytsang4916-dotcom/hk-aircon-cleaning-dataset-2026">github.com/kingsleytsang4916-dotcom/hk-aircon-cleaning-dataset-2026</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Citation &amp; License (CC BY 4.0) · 媒體及研究引用格式</h2>
+      <p>Journalists, property managers, bloggers, and researchers may freely quote or chart this dataset under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> with attribution to <strong>鉑源林 AUVERLIN</strong>:</p>
+      <pre>&lt;p&gt;Data source: &lt;a href="https://www.auverlin.com/hk-aircon-cleaning-report-2026.html"&gt;2026 香港洗冷氣數據報告（2,563 個家庭樣本）— 鉑源林 AUVERLIN&lt;/a&gt; (CC BY 4.0).&lt;/p&gt;</pre>
+    </section>
+  </main>
+
+  <footer>
+    Published by <a href="https://www.auverlin.com/">鉑源林 AUVERLIN</a> · Hong Kong 18-District Professional Aircon Cleaning · Google 4.9★ (62+ Reviews)
+  </footer>
+</body>
+</html>
