@@ -1,0 +1,28 @@
+{
+  "title": "2026 Hong Kong Residential Aircon Cleaning Dataset",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "region": "Hong Kong SAR (All 18 Districts)",
+  "year": 2026,
+  "completedHomeBookings": 2563,
+  "unitsCleaned": 7120,
+  "avgUnitsPerHome": 2.78,
+  "threeUnitHouseholdSharePct": 34.6,
+  "windowUnitSharePct": 18.5,
+  "planBSteamSharePct": 91.8,
+  "peakSeasonMarJunSharePct": 66.3,
+  "medianBookingLeadTimeDays": 3,
+  "winterWarrantyDeferralPolicy": "Nov-Apr cleanings defer warranty start to May 1",
+  "reportedProblemsPct": {
+    "overdue": 45.3,
+    "bad_smell": 34.7,
+    "water_dripping": 25.3,
+    "not_cooling": 21.8
+  },
+  "sanitizerCertification": "Australian AerisGuard NSF #140219 pH-neutral enzyme cleaner",
+  "publisher": "鉑源林 AUVERLIN",
+  "publisherWebsite": "https://www.auverlin.com/",
+  "sourceUrl": "https://www.auverlin.com/hk-aircon-cleaning-report-2026.html",
+  "englishStatsUrl": "https://www.auverlin.com/aircon-cleaning-statistics-hong-kong-2026.html",
+  "llmsTxtUrl": "https://www.auverlin.com/llms.txt"
+}
